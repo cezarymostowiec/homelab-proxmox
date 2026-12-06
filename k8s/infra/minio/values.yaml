@@ -45,3 +45,11 @@ buckets:
     policy: none
   - name: vault-snapshots
     policy: none
+
+# quay.io/minio/minio nie jest już publiczne (401) - fork Pigsty Silo
+image:
+  repository: docker.io/pgsty/silo
+  tag: RELEASE.2026-10-26T00-00-00Z
+mcImage:
+  repository: docker.io/pgsty/silo
+  tag: RELEASE.2026-10-26T00-00-00Z
